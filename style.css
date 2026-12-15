@@ -1,0 +1,62 @@
+#header {
+    font-family: "Old Standard TT", serif;
+    background-color: #0edde4;
+    text-align: center;
+    font-size:40px;
+}
+
+#slogan {
+    font-family: "Bungee Shade", sans-serif;
+    background-color: #0edde4;
+    text-align: center;
+}
+
+#bagel {
+    font-family: "Old Standard TT", serif;
+    background-color: #0edde4;
+}
+
+#bagel-sandwich {
+    font-family: "Old Standard TT", serif;
+    background-color: #0edde4;
+}
+
+#breakfast-wrap {
+    font-family: "Old Standard TT", serif;
+    background-color: #4890ab;
+    color: #ffffff;
+}
+
+#deli {
+    font-family: "Old Standard TT", serif;
+    background-color: #4890ab;
+    color:#ffffff;
+}
+
+#drink {
+    font-family: "Old Standard TT", serif;
+    background-color: #d9d9d9;
+}
+
+#footer {
+    background-color: #d9d9d9;
+}
+
+li {
+    font-family: "PT Serif Caption", serif;
+}
+
+.item {
+    display: flex;
+}
+
+.dots {
+  flex: 1;
+  border-bottom: 2px dotted #9aa8a8;
+  margin: 5 8px;
+}
+
+* {
+    margin: 0;
+    padding: 20px;
+}
